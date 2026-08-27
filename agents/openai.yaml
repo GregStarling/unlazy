@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unlazy"
+  short_description: "Prove substantial work is actually complete"
+  default_prompt: "Use $unlazy to decide whether this task warrants gates, then prove every required outcome."
+policy:
+  allow_implicit_invocation: true

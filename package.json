@@ -1,0 +1,15 @@
+{
+  "name": "unlazy-skill",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Portable completion discipline with complexity-warranted, evidence-backed gates",
+  "repository": "https://github.com/GregStarling/unlazy",
+  "unlazyUpstreamCommit": "da0b00a3a6b706b471797cd4ef579ae1001ff6d7",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run-tests.mjs && node tests/dispatch-tests.mjs && node tests/hardening-tests.mjs && node tests/stress-tests.mjs && node tests/lint-tests.mjs && node tests/contract-tests.mjs && node tests/self-check.mjs"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
